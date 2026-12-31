@@ -1,0 +1,20 @@
+table,td,th {
+	margin: 50px;
+	padding: 40px;
+	border: 40px;
+	border-radius: 50;
+	color: black;
+	cells:padding30px;
+}
+
+*{
+	text-align: center;
+	background: lightblue;
+}
+
+form{
+	margin: 20px;
+}
+cells{
+	padding: 30px;
+}
